@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "254522526633",
+    "firebase_url": "https://turnos-fd8a8-default-rtdb.firebaseio.com",
+    "project_id": "turnos-fd8a8",
+    "storage_bucket": "turnos-fd8a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254522526633:android:bf66d681a60dbf028c52b8",
+        "android_client_info": {
+          "package_name": "turnos.guardias"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "254522526633-8junob0m7mhiv61d5tacld0tcp2ado5e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9o_9PEYkgHQAFXLXpFgZ6nzYfFXXlOhs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "254522526633-8junob0m7mhiv61d5tacld0tcp2ado5e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
